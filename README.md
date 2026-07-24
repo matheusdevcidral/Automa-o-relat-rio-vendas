@@ -6,7 +6,7 @@ resumo consolidado, sem precisar montar tabelas manualmente no Excel.
 
 ## O que o projeto faz
 
-1. Lê uma planilha de vendas (`vendas.xlsx`) com data, produto, região e valor.
+1. Lê uma planilha de vendas (`vendas.xlsx`) com data, produto, região, valor e quantidade.
 2. Soma o total vendido, agrupando por:
    - Produto
    - Região
@@ -25,10 +25,10 @@ resumo consolidado, sem precisar montar tabelas manualmente no Excel.
 ```bash
 pip install pandas openpyxl
 
-# gerar uma planilha de vendas fictícia para testar
+# gera uma planilha de vendas fictícia para testar
 python gerar_dados_exemplo.py
 
-# gerar o relatório automático a partir da planilha
+# gera o relatório automático a partir da planilha
 python relatorio_simples.py
 ```
 
